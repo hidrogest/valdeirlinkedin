@@ -144,10 +144,10 @@
       const imgBefore = "https://ui-avatars.com/api/?name=Valdeir+Resende&size=200&background=e2e8f0&color=94a3b8";
       const imgAfter = "https://ui-avatars.com/api/?name=Valdeir+Resende&size=200&background=0a66c2&color=fff";
       
-      // IMAGENS DE CAPA (Banner) - Padronizado Hidrogest
+      // IMAGENS DE CAPA (Banner) - Capa do Valdeir
       const bgBefore = "https://placehold.co/1200x360/e2e8f0/64748b?text=Sem+imagem+de+capa";
-      const bgAfter = "https://drive.google.com/thumbnail?id=1TFGhDmkXPHxINwiQ2I3pNhcENQCyAN2p&sz=w1200";
-      const bgAfterDownload = "https://drive.google.com/uc?export=download&id=1TFGhDmkXPHxINwiQ2I3pNhcENQCyAN2p";
+      const bgAfter = "https://drive.google.com/thumbnail?id=11X50tkVvzhpobGo8P6q4xwoPzMDNYQkB&sz=w1200";
+      const bgAfterDownload = "https://drive.google.com/uc?export=download&id=11X50tkVvzhpobGo8P6q4xwoPzMDNYQkB";
 
       // LOGOS
       const logoHidrogest = "https://drive.google.com/thumbnail?id=1aWt-ZBZIvBdviJ3hoYVExMUoQlFEt15O&sz=w200";
@@ -188,7 +188,7 @@
       };
 
       const checklistItems = [
-        { id: 1, text: "Inclusão de Foto de Perfil Profissional (Pendente)", done: false }, // Fica pendente para o usuário tirar a foto
+        { id: 1, text: "Inclusão de Foto de Perfil Profissional (Pendente)", done: false },
         { id: 2, text: "Inclusão de Banner Institucional Hidrogest", done: isOptimized },
         { id: 3, text: "Atualização de Cargo para Técnico Hidrometrista Pleno", done: isOptimized },
         { id: 4, text: "Inclusão de Resumo e Formação Técnica", done: isOptimized },
@@ -350,7 +350,7 @@
                     
                     <img 
                       src={bgAfter} 
-                      alt="Capa Hidrogest" 
+                      alt="Capa Valdeir Hidrogest" 
                       className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ${isOptimized ? 'opacity-100' : 'opacity-0'}`}
                     />
 
@@ -514,7 +514,6 @@
                 </div>
               </div>
 
-              {/* SEÇÃO EDUCAÇÃO ADICIONADA */}
               {isOptimized && (
               <div className="bg-white/95 backdrop-blur-xl rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-white p-4 sm:p-6 hover:shadow-lg transition-all duration-300">
                 <h2 className="text-xl font-bold text-gray-900 mb-6">Formação Acadêmica</h2>
@@ -537,7 +536,6 @@
               </div>
               )}
 
-              {/* COMPETÊNCIAS */}
               {isOptimized && (
                 <div className="bg-white/95 backdrop-blur-xl rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-white p-4 sm:p-6 hover:shadow-lg transition-all duration-300">
                   <h2 className="text-xl font-bold text-gray-900 mb-6">Competências Principais</h2>
@@ -552,7 +550,6 @@
             </div>
           </div>
 
-          {/* MODAL COPIAR TEXTOS */}
           {showCopyModal && (
             <div className="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-[100] flex items-center justify-center p-4">
               <div className="bg-white/95 backdrop-blur-xl rounded-2xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto flex flex-col border border-white">
@@ -610,7 +607,6 @@
       );
     }
 
-    // Inicializando o React no DOM
     const root = ReactDOM.createRoot(document.getElementById('root'));
     root.render(<App />);
   </script>
